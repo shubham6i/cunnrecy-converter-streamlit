@@ -21,6 +21,5 @@ pip install -r requirements.txt
 streamlit run src/chai_streamlit/Currency_converter.py
 ```
 
-## Author
 
-Shubham
+https://cunnrecy-converter-app-9acbqgbxdmxbezupqszjcv.streamlit.app/
